@@ -76,3 +76,29 @@ testit_*
 *.prd
 testit*
 out*
+AppData/
+Application Data/
+Cookies/
+Local Settings/
+My Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+.vscode/
+.snap/
+.ipython/
+.lesshst
+.dbus-keyrings
+.gitconfig
+.idl
+*.exe
+*.jlf
+*.jmars
+*.vr
+*.ini
+*.txt
+*.pptx
+*.csv
