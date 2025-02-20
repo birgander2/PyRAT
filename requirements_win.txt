@@ -1,4 +1,4 @@
-python>=3.6
+python>=3.9
 pyqt>=5
 numpy
 numexpr
